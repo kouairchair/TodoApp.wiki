@@ -3,7 +3,7 @@ Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3]
 	- WindowsのミニPC
 		- モニターやキーボードは別途必要になるが、汎用性や無難かつ性能面で高コスパなPCならこれ。[MINIS FORUM]([https://store.minisforum.jp](https://store.minisforum.jp/)が知る限りのお勧めで4、5万で買える。TVの裏のVESAマウントにもつけられる。あとからメモリ増設なども簡単にできる。
 	- 普通のWindowsノートPC
-		- レッツノートや Surface？お勧めは分からない。。それなりの性能を求めると10万くらいはかかりそう。
+		- [レッツノート](https://ec-plus.panasonic.jp/store/page/pc/?utm_source=google&utm_medium=cpc&utm_campaign=aws_se_letsnote_pc_irep&gclid=CjwKCAjw_tWRBhAwEiwALxFPocSDj29tuDSTbiabE9DuQVJsyjy2SZGNUlqeJXLMKelUrmrd6Z4GoBoChioQAvD_BwE)や[Surface](https://www.microsoft.com/ja-jp/surface?&ef_id=CjwKCAjw_tWRBhAwEiwALxFPoUzEmK0oSI6bxA04Z5v7yKD4tVZD9Vx4h8efRo4D7Jts2BpNYx8ZWRoCeEoQAvD_BwE:G:s&s_kwcid=AL!4249!3!534084173191!e!!g!!surface&ef_id=CjwKCAjw_tWRBhAwEiwALxFPoUzEmK0oSI6bxA04Z5v7yKD4tVZD9Vx4h8efRo4D7Jts2BpNYx8ZWRoCeEoQAvD_BwE:G:s&OCID=AID2200083_SEM_CjwKCAjw_tWRBhAwEiwALxFPoUzEmK0oSI6bxA04Z5v7yKD4tVZD9Vx4h8efRo4D7Jts2BpNYx8ZWRoCeEoQAvD_BwE:G:s&gclid=CjwKCAjw_tWRBhAwEiwALxFPoUzEmK0oSI6bxA04Z5v7yKD4tVZD9Vx4h8efRo4D7Jts2BpNYx8ZWRoCeEoQAvD_BwE)？お勧めは分からない。。それなりの性能を求めると10万くらいはかかりそう。
 	- Macbook
 		- 汎用性は高くないがそれ以外のコスパではWindowsPCよりも高いと思う。デザイン系の作業や動画編集などなら汎用性も高い。
 			- [M1 Macbook Air](https://www.apple.com/jp/shop/product/FGN63J/A/133インチmacbook-air-整備済製品-8コアcpuと7コアgpuを搭載したapple-m1チップ-スペースグレイ)
