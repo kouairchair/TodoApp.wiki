@@ -19,3 +19,4 @@ Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3]
 		- [iPad 9世代](https://www.apple.com/jp/shop/buy-ipad/ipad-10-2)
 			- 廉価版モデルで39800円〜。普段使いなら十分な性能で、[廉価版のSmart Keyboard](https://www.apple.com/jp/shop/product/MX3L2J/A/ipad第9世代用smart-keyboard-日本語jis)もあるが↑と比べてトラックパッドがないしPCとしては物足りないかも。
 - AmazonでPCなど高い買い物をする時は絶対[Keepa](https://youtu.be/gyzUrArRVAU)を使った方が良い。
+- ウクライナとロシアの戦争が長期化すれば半導体不足がさらに加速して、PCが値上がりする可能性が高いと言われている。
