@@ -18,3 +18,4 @@ Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3]
 			- iPad最上位モデルで94800円〜。一回り大きい12.9インチ版は+35000円。[Smart Keyboard](https://www.apple.com/jp/shop/product/MXQT2J/A/11インチipad-pro第3世代・ipad-air第5世代用magic-keyboard-日本語-ブラック?fnode=867f0c1b36560b8c3ad1a9a9a3306434544b8a3e9ef0962337a95fe4e77e16dfd594a38891e74cf12dcfd0c3c6225b0857c42eb9a0d7114f2805fb4e3c0a3ba6530eeac490fd5dccfcf3ed10863ccc67fecb55788d6a37df65e42714d58655380e754e0a4476c680ffbca1e58629b5d8)も使えるがやはり汎用性の難点あり。
 		- [iPad 9世代](https://www.apple.com/jp/shop/buy-ipad/ipad-10-2)
 			- 廉価版モデルで39800円〜。普段使いなら十分な性能で、[廉価版のSmart Keyboard](https://www.apple.com/jp/shop/product/MX3L2J/A/ipad第9世代用smart-keyboard-日本語jis)もあるが↑と比べてトラックパッドがないしPCとしては物足りないかも。
+- AmazonでPCなど高い買い物をする時は絶対[Keepa](https://youtu.be/gyzUrArRVAU)を使った方が良い。
