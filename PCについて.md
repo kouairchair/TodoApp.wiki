@@ -1,4 +1,4 @@
-Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3](https://s.kakaku.com/item/K0001342944/?cid=shop_google_00010003&gclid=CjwKCAjw_tWRBhAwEiwALxFPoVa-JRK1OW7ZYOpxZvUIoJ98iX7BVwemlowcnIDfjJYXLqKcfqyLoBoCxjAQAvD_BwE)で4万円くらい)基本的にブラウジング向けのPCで、性能やストレージ容量も微妙でクラウド使うこと前提。オフィスもクラウド上で一応使えるしクラウドゲームに頼ればゲームも一応できる。タブレットとして使うのがメインならiPadが良いと思う。利用時間の制限はあるがauスマートパスなら月額548円でクラウドゲームができる。（後述のPC達でももちろんできる。iPadは確かできない？）
+Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3](https://s.kakaku.com/item/K0001342944/?cid=shop_google_00010003&gclid=CjwKCAjw_tWRBhAwEiwALxFPoVa-JRK1OW7ZYOpxZvUIoJ98iX7BVwemlowcnIDfjJYXLqKcfqyLoBoCxjAQAvD_BwE)で4万円くらい)基本的にブラウジング向けのPCで、性能やストレージ容量も微妙でクラウド使うこと前提。オフィスもクラウド上で一応使えるしクラウドゲームに頼ればゲームも一応できる。タブレットとして使うのがメインならiPadが良いと思う。利用時間の制限はあるが[auスマートパス](https://cloudgame.auone.jp/smps.html)なら月額548円でクラウドゲームができる。（後述のPC達でももちろんできる。iPadは確かできない？）
 参考記事: [ChromeBookは玄人向けの代物](https://campuslives.com/chromebookは玄人向けの代物（玄人も使いこなせないよ/)
 - じゃあ何が良いのか？他の選択肢は？
 	- WindowsのミニPC
