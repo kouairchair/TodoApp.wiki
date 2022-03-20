@@ -2,7 +2,7 @@ Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3]
 参考記事: [ChromeBookは玄人向けの代物](https://campuslives.com/chromebookは玄人向けの代物（玄人も使いこなせないよ/)
 - じゃあ何が良いのか？他の選択肢は？
 	- WindowsのミニPC
-		- モニターやキーボードは別途必要になるが、汎用性や無難かつ性能面で高コスパなPCならこれ。[MINIS FORUM]([https://store.minisforum.jp](https://store.minisforum.jp/)が知る限りのお勧めで4、5万で買える。TVの裏のVESAマウントにもつけられる。あとからメモリ増設なども簡単にできる。
+		- モニターやキーボードは別途必要になるが、汎用性や無難かつ性能面で高コスパなPCならこれ。[MINIS FORUM](https://store.minisforum.jp/)が知る限りのお勧めで4、5万で買える。TVの裏のVESAマウントにもつけられる。あとからメモリ増設なども簡単にできる。
 	- 普通のWindowsノートPC
 		- [レッツノート](https://ec-plus.panasonic.jp/store/page/pc/?utm_source=google&utm_medium=cpc&utm_campaign=aws_se_letsnote_pc_irep&gclid=CjwKCAjw_tWRBhAwEiwALxFPocSDj29tuDSTbiabE9DuQVJsyjy2SZGNUlqeJXLMKelUrmrd6Z4GoBoChioQAvD_BwE)や[Surface](https://www.microsoft.com/ja-jp/surface?&ef_id=CjwKCAjw_tWRBhAwEiwALxFPoUzEmK0oSI6bxA04Z5v7yKD4tVZD9Vx4h8efRo4D7Jts2BpNYx8ZWRoCeEoQAvD_BwE:G:s&s_kwcid=AL!4249!3!534084173191!e!!g!!surface&ef_id=CjwKCAjw_tWRBhAwEiwALxFPoUzEmK0oSI6bxA04Z5v7yKD4tVZD9Vx4h8efRo4D7Jts2BpNYx8ZWRoCeEoQAvD_BwE:G:s&OCID=AID2200083_SEM_CjwKCAjw_tWRBhAwEiwALxFPoUzEmK0oSI6bxA04Z5v7yKD4tVZD9Vx4h8efRo4D7Jts2BpNYx8ZWRoCeEoQAvD_BwE:G:s&gclid=CjwKCAjw_tWRBhAwEiwALxFPoUzEmK0oSI6bxA04Z5v7yKD4tVZD9Vx4h8efRo4D7Jts2BpNYx8ZWRoCeEoQAvD_BwE)？お勧めは分からない。。値段は高めだが一番無難な選択かもしれない。それなりの性能を求めると10万くらいはかかりそう。
 	- Macbook
