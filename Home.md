@@ -1,0 +1,20 @@
+Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3](https://s.kakaku.com/item/K0001342944/?cid=shop_google_00010003&gclid=CjwKCAjw_tWRBhAwEiwALxFPoVa-JRK1OW7ZYOpxZvUIoJ98iX7BVwemlowcnIDfjJYXLqKcfqyLoBoCxjAQAvD_BwE)で4万円くらい)データ保存もブラウジング向けのPCで、性能やストレージ容量も微妙でクラウド使うこと前提。オフィスもクラウド上で一応使えるしクラウドゲームに頼ればゲームも一応できる。タブレットとして使うのがメインなiPadが良いと思う。利用時間の制限はあるがauスマートパスなら月額548円でクラウドゲームができる。（後述のPC達でももちろんできる。iPadは確かできない？）
+- じゃあ何が良いのか？他の選択肢は？
+	- WindowsのミニPC
+		- モニターやキーボードは別途必要になるが、汎用性や無難かつ性能面で高コスパなPCならこれ。[MINIS FORUM]([https://store.minisforum.jp](https://store.minisforum.jp/)が知る限りのお勧めで4、5万で買える。TVの裏のVESAマウントにもつけられる。あとからメモリ増設なども簡単にできる。
+	- 普通のWindowsノートPC
+		- レッツノートや Surface？お勧めは分からない。。それなりの性能を求めると10万くらいはかかりそう。
+	- Macbook
+		- 汎用性は高くないがそれ以外のコスパではWindowsPCよりも高いと思う。デザイン系の作業や動画編集などなら汎用性も高い。
+			- [M1 Macbook Air](https://www.apple.com/jp/shop/product/FGN63J/A/133インチmacbook-air-整備済製品-8コアcpuと7コアgpuを搭載したapple-m1チップ-スペースグレイ)
+				- 重い動画編集やゲーム等をしないなら十分すぎる性能で新古品で98000円〜買える。
+			- [M1 Mac mini](https://www.apple.com/jp/shop/product/FGNR3J/A/mac-mini-整備済製品-8コアcpuと8コアgpuを搭載したapple-m1チップ)
+				- モニターやキーボードは別途用意が必要だがM1 Macbook Airより若干高い性能で新古品で68000円〜買える。
+			- もしこーきが買うなら、[14インチMacBook](https://www.apple.com/jp/shop/buy-mac/macbook-pro/14インチ)が[整備済製品](https://www.apple.com/jp/shop/refurbished/mac)になるまで待つと思う（あと1,2ヶ月くらい？20万円くらい？)
+	- iPad
+		- [M1 iPad Air](https://www.apple.com/jp/shop/buy-ipad/ipad-air)
+			- 今月発売された新モデルで74800円〜。。ブラウジングは余裕でiPadのゲームも余裕でプレイでき、持て余すくらいの性能。[Smart Keyboard](https://www.apple.com/jp/shop/product/MXQT2J/A/11インチipad-pro第3世代・ipad-air第5世代用magic-keyboard-日本語-ブラック?fnode=867f0c1b36560b8c3ad1a9a9a3306434544b8a3e9ef0962337a95fe4e77e16dfd594a38891e74cf12dcfd0c3c6225b0857c42eb9a0d7114f2805fb4e3c0a3ba6530eeac490fd5dccfcf3ed10863ccc67fecb55788d6a37df65e42714d58655380e754e0a4476c680ffbca1e58629b5d8)との組合せで ほぼPC使いができる。汎用性はMacbookよりも少し低いかも。
+		- [M1 iPad Pro](https://www.apple.com/jp/shop/buy-ipad/ipad-pro)
+			- iPad最上位モデルで94800円〜。一回り大きい12.9インチ版は+35000円。[Smart Keyboard](https://www.apple.com/jp/shop/product/MXQT2J/A/11インチipad-pro第3世代・ipad-air第5世代用magic-keyboard-日本語-ブラック?fnode=867f0c1b36560b8c3ad1a9a9a3306434544b8a3e9ef0962337a95fe4e77e16dfd594a38891e74cf12dcfd0c3c6225b0857c42eb9a0d7114f2805fb4e3c0a3ba6530eeac490fd5dccfcf3ed10863ccc67fecb55788d6a37df65e42714d58655380e754e0a4476c680ffbca1e58629b5d8)も使えるがやはり汎用性の難点あり。
+		- [iPad 9世代](https://www.apple.com/jp/shop/buy-ipad/ipad-10-2)
+			- 廉価版モデルで39800円〜。普段使いなら十分な性能で、[廉価版のSmart Keyboard](https://www.apple.com/jp/shop/product/MX3L2J/A/ipad第9世代用smart-keyboard-日本語jis)もあるが↑と比べてトラックパッドがないしPCとしては物足りないかも。
