@@ -21,4 +21,4 @@ Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3]
 			- 廉価版モデルで39800円〜。普段使いなら十分な性能で、[廉価版のSmart Keyboard](https://www.apple.com/jp/shop/product/MX3L2J/A/ipad第9世代用smart-keyboard-日本語jis)もあるが↑と比べてトラックパッドがないしPC使いとしては物足りないかも。
 - AmazonでPCなど高い買い物をする時は絶対[Keepa](https://youtu.be/gyzUrArRVAU)を使った方が良い。
 - ウクライナとロシアの戦争が長期化すれば半導体不足がさらに加速して、PCやタブレットが値上がりする可能性が高いと言われている。
-- CPUの性能を調べる時に、参考になりそうなサイトがあった→[PassMarkの目安](https://resanaplaza.com/2022/01/30/【解説】cpuのpassmarkとは？数値の目安は？/)→PassMarkの値を調べるには、Google検索で「passmark <実際のCPU名を入力する>」と検索すると良い。
+- CPUの性能を調べる時に、参考になりそうなサイトがあった→[PassMarkの目安](https://resanaplaza.com/2022/01/30/【解説】cpuのpassmarkとは？数値の目安は？/) PassMarkの値を調べるには、Google検索で「passmark <実際のCPU名を入力する>」と検索すると良い。
