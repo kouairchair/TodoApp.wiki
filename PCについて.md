@@ -26,6 +26,6 @@ Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3]
 	 - Surface Laptop Go 
 		- [中古65800円+1320円オフィス付き1ヶ月保証](https://www.janpara.co.jp/sale/search/detail/?SRCODE=78232659&SHPCODE=78&TYPE=&gclid=Cj0KCQjw5-WRBhCKARIsAAId9Flx3W931qCQgeAUX9DSev4t2KACIPz86661KUBDsQRVfI6uxLNSKVUaAum1EALw_wcB)
 		- [中古60500円+800円オフィスなし3ヶ月保証](https://netmall.hardoff.co.jp/product/2669302/)
-		- [中古65200円+0円オフィス付きか質問中1週間保証](https://price-rank.com/p/6390/s/53186397/r)
-		- [中古66000円+1200円-楽天ポイントオフィス付きか要電話6ヶ月保証](https://netmall.hardoff.co.jp/product/2526310/)
+		- [中古65200円+0円-楽天ポイントオフィス付きか質問中1週間保証](https://price-rank.com/p/6390/s/53186397/r)
+		- [中古66000円+1200円オフィス付きか要電話6ヶ月保証](https://netmall.hardoff.co.jp/product/2526310/)
 		- [中古69800円+0円-楽天ポイントオフィス付きか質問中3ヶ月保証](https://item.rakuten.co.jp/pc-good/221691/?scid=af_sp_etc&sc2id=af_101_0_0)
