@@ -28,3 +28,4 @@ Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3]
 		- [中古60500円+800円オフィスなし3ヶ月保証](https://netmall.hardoff.co.jp/product/2669302/)
 		- [中古65200円+0円オフィス付きか質問中1週間保証](https://price-rank.com/p/6390/s/53186397/r)
 		- [中古66000円+1200円オフィス付きか要電話6ヶ月保証](https://netmall.hardoff.co.jp/product/2526310/)
+		- [中古66800円+970円オフィス付きか要確認3ヶ月保証](https://iosys.co.jp/items/notepc/mobilenote/microsoft/surface_laptop_go/235043)
