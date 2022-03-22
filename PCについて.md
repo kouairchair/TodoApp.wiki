@@ -24,6 +24,6 @@ Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3]
 - CPUの性能を調べる時に、参考になりそうなサイトがあった→[PassMarkの目安](https://resanaplaza.com/2022/01/30/【解説】cpuのpassmarkとは？数値の目安は？/) PassMarkの値を調べるには、Google検索で「passmark <実際のCPU名を入力する>」と検索すると良い。
 - 妻のPC検討
 	 - Surface Laptop Go 
-		- [中古65800円+1320円オフィス付き](https://www.janpara.co.jp/sale/search/detail/?SRCODE=78232659&SHPCODE=78&TYPE=&gclid=Cj0KCQjw5-WRBhCKARIsAAId9Flx3W931qCQgeAUX9DSev4t2KACIPz86661KUBDsQRVfI6uxLNSKVUaAum1EALw_wcB)
-		- [中古60500円オフィスなし3ヶ月保証](https://netmall.hardoff.co.jp/product/2669302/)
+		- [中古65800円+1320円オフィス付き1ヶ月保証](https://www.janpara.co.jp/sale/search/detail/?SRCODE=78232659&SHPCODE=78&TYPE=&gclid=Cj0KCQjw5-WRBhCKARIsAAId9Flx3W931qCQgeAUX9DSev4t2KACIPz86661KUBDsQRVfI6uxLNSKVUaAum1EALw_wcB)
+		- [中古60500円+800円オフィスなし3ヶ月保証](https://netmall.hardoff.co.jp/product/2669302/)
 		- [中古65200円オフィス付きか質問中](https://price-rank.com/p/6390/s/53186397/r)
