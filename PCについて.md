@@ -26,3 +26,4 @@ Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3]
 	 - Surface Laptop Go 
 		- [中古65800円オフィス付き](https://www.janpara.co.jp/sale/search/detail/?SRCODE=78232659&SHPCODE=78&TYPE=&gclid=Cj0KCQjw5-WRBhCKARIsAAId9Flx3W931qCQgeAUX9DSev4t2KACIPz86661KUBDsQRVfI6uxLNSKVUaAum1EALw_wcB)
 		- [中古60500円オフィスなし](https://netmall.hardoff.co.jp/product/2669302/)
+                - [中古65200円オフィス付きか質問中](https://price-rank.com/p/6390/s/53186397/r)
