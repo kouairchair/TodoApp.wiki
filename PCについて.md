@@ -29,3 +29,4 @@ Chromebookは玄人向けかも（こーき兄情報。所持機種は[Asus CM3]
 		- [中古65200円+0円-楽天ポイント　オフィスなし　1週間保証](https://price-rank.com/p/6390/s/53186397/r)
 		- [中古66000円+1200円　オフィス付きか要電話　6ヶ月保証](https://netmall.hardoff.co.jp/product/2526310/)
 		- [中古69800円+0円-楽天ポイント　オフィスなし　３ヶ月保証](https://item.rakuten.co.jp/pc-good/221691/?scid=af_sp_etc&sc2id=af_101_0_0)
+		- [新品88008円+0円-楽天ポイント約19000ポイント　オフィスあり　](https://item.rakuten.co.jp/yamada-denki/6996970013/?s-id=bh_pc_item_list_name)
